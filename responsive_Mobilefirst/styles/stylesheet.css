@@ -6,7 +6,7 @@
   box-sizing: border-box;
   font-family: 'Roboto', 'Times New Roman', Times, serif, sans-serif;
   --oscuro: linear-gradient(to right top, #b9b9b9, #ffffff);
-  --titlecolor: rgb(86, 2, 86);
+  --titlecolor: rgb(72, 16, 23);
 }
 
 /*Estilos Mobile First*/
